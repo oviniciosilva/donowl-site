@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["LH7M6KJCYM.com.donowl.app"],
+        "components": [
+          { "/": "/p/*", "comment": "Perfil compartilhado do profissional" }
+        ]
+      }
+    ]
+  }
+}
