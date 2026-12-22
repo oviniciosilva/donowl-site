@@ -3,227 +3,139 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>donowl — encontre profissionais de esporte e bem-estar</title>
-<meta name="description" content="O donowl conecta você a profissionais de musculação, yoga, corrida e outras modalidades perto de você. Agende e pague pelo aplicativo.">
+<title>donowl: encontre profissionais de esporte e bem-estar</title>
+<meta name="description" content="Encontre profissionais de atividades físicas e bem-estar perto de você, agende e pague pelo app donowl.">
+<link rel="canonical" href="https://donowl.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://donowl.com/">
+<meta property="og:title" content="donowl: encontre profissionais de esporte e bem-estar">
+<meta property="og:description" content="Encontre profissionais de atividades físicas e bem-estar perto de você, agende e pague pelo app donowl.">
+<meta property="og:image" content="https://donowl.com/assets/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#EDEEF2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A0A0C" media="(prefers-color-scheme: dark)">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css">
-<style>
-  .hero {
-    max-width: 1080px;
-    margin: 0 auto;
-    padding: 64px 20px 40px;
-    display: grid;
-    grid-template-columns: 1.1fr 0.9fr;
-    gap: 40px;
-    align-items: center;
-  }
-  @media (max-width: 780px) {
-    .hero { grid-template-columns: 1fr; padding-top: 36px; }
-  }
-  .eyebrow {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 12px;
-    letter-spacing: .08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    font-weight: 600;
-    margin-bottom: 14px;
-  }
-  h1 {
-    font-family: 'Fraunces', serif;
-    font-weight: 600;
-    font-size: clamp(32px, 5vw, 48px);
-    line-height: 1.12;
-    margin: 0 0 18px;
-    text-wrap: balance;
-  }
-  .lead {
-    font-size: 17px;
-    line-height: 1.6;
-    color: var(--ink-muted);
-    max-width: 46ch;
-    margin: 0 0 32px;
-  }
-  .store-buttons {
-    display: flex;
-    gap: 12px;
-    flex-wrap: wrap;
-  }
-  .store-button {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    padding: 11px 18px;
-    border-radius: 12px;
-    background: var(--ink);
-    color: var(--bg);
-    text-decoration: none;
-    font-weight: 600;
-    font-size: 14px;
-    position: relative;
-    opacity: .55;
-    cursor: default;
-  }
-  .store-button svg { width: 20px; height: 20px; flex-shrink: 0; }
-  .store-button .label {
-    display: flex;
-    flex-direction: column;
-    line-height: 1.25;
-  }
-  .store-button .label small {
-    font-size: 10.5px;
-    font-weight: 500;
-    opacity: .8;
-  }
-  .soon-badge {
-    position: absolute;
-    top: -9px;
-    right: -8px;
-    background: var(--accent);
-    color: #fff;
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: .03em;
-    padding: 3px 7px;
-    border-radius: 999px;
-    text-transform: uppercase;
-  }
-  .hero-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 24px;
-    padding: 28px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    gap: 14px;
-    min-height: 260px;
-  }
-  .hero-card img { height: 84px; width: 84px; object-fit: contain; }
-  .hero-card p { margin: 0; color: var(--ink-muted); font-size: 14px; max-width: 30ch; }
-
-  .features {
-    max-width: 1080px;
-    margin: 20px auto 0;
-    padding: 40px 20px;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-  }
-  @media (max-width: 780px) {
-    .features { grid-template-columns: 1fr; }
-  }
-  .feature {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 18px;
-    padding: 22px;
-  }
-  .feature .icon {
-    width: 40px;
-    height: 40px;
-    border-radius: 12px;
-    background: var(--accent-soft);
-    color: var(--accent-strong);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 14px;
-  }
-  .feature h3 {
-    font-family: 'Fraunces', serif;
-    font-size: 17px;
-    margin: 0 0 8px;
-  }
-  .feature p {
-    font-size: 14px;
-    color: var(--ink-muted);
-    line-height: 1.55;
-    margin: 0;
-  }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/home.css">
 </head>
 <body>
 
-<header class="site-header">
-  <a class="brand" href="/">
-    <picture>
-      <source srcset="assets/donowl_logo_light.png" media="(prefers-color-scheme: dark)">
-      <img src="assets/donowl_logo.png" alt="donowl">
-    </picture>
-    <span>donowl</span>
-  </a>
-  <nav class="site-nav">
-    <a href="termos-de-uso.html">Termos de Uso</a>
-    <a href="politica-de-privacidade.html">Privacidade</a>
-  </nav>
+<header class="top">
+  <div class="bar card">
+    <a class="brand" href="/"><picture><source srcset="assets/coruja_light.webp" media="(prefers-color-scheme: dark)"><img src="assets/coruja.webp" width="30" height="30" alt=""></picture>donowl</a>
+    <nav class="links" aria-label="Principal"><a href="#como-funciona">Como funciona</a><a href="#modalidades">Modalidades</a><a href="#profissionais">Para profissionais</a><a href="#duvidas">Dúvidas</a></nav>
+    <details class="menu">
+      <summary aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+      <nav class="card" aria-label="Principal"><a href="#como-funciona">Como funciona</a><a href="#modalidades">Modalidades</a><a href="#profissionais">Para profissionais</a><a href="#duvidas">Dúvidas</a></nav>
+    </details>
+  </div>
 </header>
 
-<section class="hero">
+<main>
+<section class="wrap hero">
   <div>
-    <div class="eyebrow">Musculação · Yoga · Corrida · e muito mais</div>
-    <h1>Encontre o profissional certo pra treinar do seu jeito.</h1>
-    <p class="lead">O donowl conecta você a profissionais de atividades físicas e bem-estar perto de você. Busque, agende e pague pelo aplicativo — sem burocracia.</p>
-    <div class="store-buttons">
-      <span class="store-button" aria-disabled="true">
-        <span class="soon-badge">Em breve</span>
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17.03 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.5 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.27-2.15 3.79.03 3.02 2.65 4.02 2.68 4.03-.02.07-.42 1.44-1.38 2.85zM13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-        <span class="label"><small>Baixar na</small>App Store</span>
-      </span>
-      <span class="store-button" aria-disabled="true">
-        <span class="soon-badge">Em breve</span>
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 2.4c-.34.2-.6.6-.6 1.1v17c0 .5.26.9.6 1.1l9.75-9.6L3.6 2.4zm12.2 9.6l2.8-2.75 4.1 2.35c.7.4.7 1.4 0 1.8l-4.1 2.35-2.8-2.75.85-.5-.85-.5zm-1.3-1.3L4.3 1.7l9.4 5.4 2.0-2zM4.3 22.3l9.4-5.4 2.0 2z"/></svg>
-        <span class="label"><small>Disponível no</small>Google Play</span>
-      </span>
+    <h1>Treine com o profissional certo para você.</h1>
+    <p class="sub">Encontre profissionais de atividades físicas e bem-estar perto de você. Agende e pague pelo app.</p>
+    <!-- Quando as lojas aprovarem: trocar cada <span class="store"> por <a class="store" href="link da loja"> e "Em breve na/no" por "Baixar na/no". Fazer o mesmo em p/index.html. -->
+    <div class="stores">
+      <span class="store"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17.03 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.5 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.27-2.15 3.79.03 3.02 2.65 4.02 2.68 4.03-.02.07-.42 1.44-1.38 2.85zM13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span><small>Em breve na</small>App Store</span></span>
+      <span class="store"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.6v18.8c0 .5.5.8.9.5l9.6-9.9L4.9 2.1c-.4-.3-.9 0-.9.5zM15.600 10.900l2.700-2.800L7.300 2.100zM15.600 13.100L7.300 21.900l11-6zM19.500 8.800L16.700 12l2.800 3.200 2.700-1.500c1.200-.7 1.200-2.700 0-3.400z"/></svg><span><small>Em breve no</small>Google Play</span></span>
     </div>
   </div>
-  <div class="hero-card">
-    <picture>
-      <source srcset="assets/donowl_logo_light.png" media="(prefers-color-scheme: dark)">
-      <img src="assets/donowl_logo.png" alt="">
-    </picture>
-    <p>App em fase final de lançamento — os links das lojas aparecem aqui assim que a publicação sair do ar.</p>
+  <div class="phones">
+    <div class="phone back"><img src="assets/app/perfil-profissional.webp" width="640" height="1387" alt="Perfil de uma profissional de yoga no app, com nota, preço e local"></div>
+    <div class="phone front"><img src="assets/app/inicio.webp" width="640" height="1387" alt="Tela inicial do app, com modalidades e profissionais perto de você"></div>
   </div>
 </section>
 
-<section class="features">
-  <div class="feature">
-    <div class="icon">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+<section class="wrap" id="modalidades">
+  <h2>Do treino ao bem-estar</h2>
+  <p class="sub">Estas são algumas das modalidades que você encontra no app.</p>
+  <ul class="owls">
+    <li><span><img src="assets/corujas/personal_trainer.webp" width="240" height="240" alt="" loading="lazy"></span>Personal Trainer</li>
+    <li><span><img src="assets/corujas/yoga.webp" width="240" height="240" alt="" loading="lazy"></span>Yoga</li>
+    <li><span><img src="assets/corujas/running.webp" width="240" height="240" alt="" loading="lazy"></span>Corrida</li>
+    <li><span><img src="assets/corujas/beach_tennis.webp" width="240" height="240" alt="" loading="lazy"></span>Beach Tennis</li>
+    <li><span><img src="assets/corujas/pilates.webp" width="240" height="240" alt="" loading="lazy"></span>Pilates</li>
+    <li><span><img src="assets/corujas/musculacao.webp" width="240" height="240" alt="" loading="lazy"></span>Musculação</li>
+    <li><span><img src="assets/corujas/funcional.webp" width="240" height="240" alt="" loading="lazy"></span>Funcional</li>
+    <li><span><img src="assets/corujas/jiujitsu.webp" width="240" height="240" alt="" loading="lazy"></span>Jiu-Jitsu</li>
+    <li><span><img src="assets/corujas/surf.webp" width="240" height="240" alt="" loading="lazy"></span>Surf</li>
+    <li><span><img src="assets/corujas/danca.webp" width="240" height="240" alt="" loading="lazy"></span>Dança</li>
+    <li><span><img src="assets/corujas/massage.webp" width="240" height="240" alt="" loading="lazy"></span>Massagem</li>
+    <li><span><img src="assets/corujas/nutricionista.webp" width="240" height="240" alt="" loading="lazy"></span>Nutrição</li>
+  </ul>
+</section>
+
+<section class="wrap" id="como-funciona">
+  <h2>Como funciona</h2>
+  <ol class="steps">
+    <li class="card"><h3>1. Escolha o profissional</h3><p>Compare avaliações, preços, locais e distância.</p><div class="crop"><img src="assets/app/perfil-profissional.webp" width="640" height="1387" alt="" loading="lazy"></div></li>
+    <li class="card"><h3>2. Agende e pague</h3><p>Escolha dia, horário e local. Pague com cartão ou Pix.</p><div class="crop"><img src="assets/app/agendar.webp" width="640" height="1387" alt="" loading="lazy"></div></li>
+    <li class="card"><h3>3. Combine os detalhes</h3><p>Converse com o profissional pelo app e compareça no horário.</p><div class="crop"><img src="assets/app/conversa.webp" width="640" height="1387" alt="" loading="lazy"></div></li>
+  </ol>
+  <p class="note">Telas do app com perfis de demonstração.</p>
+</section>
+
+<section class="wrap" id="profissionais">
+  <div class="card pro">
+    <div>
+      <h2>É profissional ou tem um estabelecimento?</h2>
+      <p class="sub">Receba novos clientes e organize sua agenda em um só lugar.</p>
+      <img class="owl" src="assets/corujas/personal_trainer.webp" width="240" height="240" alt="" loading="lazy">
     </div>
-    <h3>Busque por modalidade</h3>
-    <p>Filtre por musculação, corrida, yoga, natação e outras modalidades, perto de você ou na sua região preferida.</p>
-  </div>
-  <div class="feature">
-    <div class="icon">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
-    </div>
-    <h3>Agende na hora</h3>
-    <p>Veja a agenda real do profissional e reserve o horário que funciona pra você, direto pelo app.</p>
-  </div>
-  <div class="feature">
-    <div class="icon">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
-    </div>
-    <h3>Pague com segurança</h3>
-    <p>Pagamento processado com segurança dentro do app — sem precisar levar dinheiro ou combinar por fora.</p>
+    <ul>
+      <li><h3>Seu preço, seus horários</h3><p>Você define quanto cobra, quando e onde atende.</p></li>
+      <li><h3>Você escolhe quem atende</h3><p>Se preferir, aprove cada pedido antes de confirmar.</p></li>
+      <li><h3>Avulso, pacote ou plano mensal</h3><p>Ofereça o formato que combina com o seu trabalho.</p></li>
+      <li><h3>Pagamento pelo app</h3><p>O cliente paga ao agendar e você acompanha seus recebimentos.</p></li>
+    </ul>
   </div>
 </section>
 
-<footer class="site-footer">
-  <span>© 2026 donowl · DONOWL TECNOLOGIA LTDA · CNPJ 69.737.666/0001-23</span>
-  <nav>
-    <a href="termos-de-uso.html">Termos de Uso</a>
-    <a href="politica-de-privacidade.html">Política de Privacidade</a>
-    <a href="mailto:contato@donowl.com">contato@donowl.com</a>
-  </nav>
+<section class="wrap" id="seguranca">
+  <h2>Mais tranquilidade do começo ao fim</h2>
+  <div class="trust">
+    <div class="card"><h3>Cadastro conferido</h3><p>Nossa equipe confere os documentos antes de o perfil aparecer no app.</p></div>
+    <div class="card"><h3>Pagamento protegido</h3><p>O donowl não guarda o número do seu cartão.</p></div>
+    <div class="card"><h3>Código do atendimento</h3><p>No fim, você informa o código ao profissional para confirmar que o atendimento aconteceu.</p></div>
+    <div class="card"><h3>Avaliações de clientes</h3><p>Só avalia quem teve um atendimento concluído.</p></div>
+  </div>
+</section>
+
+<section class="wrap faq" id="duvidas">
+  <div><h2>Perguntas frequentes</h2></div>
+  <div>
+    <details class="card"><summary>Quem pode usar?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>O donowl é para maiores de 18 anos.</p></details>
+    <details class="card"><summary>Preciso pagar para ter conta?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Não. Criar a conta é grátis. Você só paga quando faz um agendamento.</p></details>
+    <details class="card"><summary>Quais formas de pagamento o app aceita?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Cartão de crédito e Pix. O pagamento é feito de forma segura por um serviço de pagamentos especializado; o donowl não guarda o número do seu cartão.</p></details>
+    <details class="card"><summary>Alguns profissionais pedem aprovação antes. Como funciona?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Você envia uma solicitação. Se o profissional aceitar, você é avisado e segue para o pagamento. Se ele não responder a tempo, a solicitação expira e nada é cobrado.</p></details>
+    <details class="card"><summary>Posso cancelar um agendamento?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Sim, pelo próprio app. Antes de confirmar, o app mostra o que acontece com o seu pagamento naquele caso. As condições estão nos <a href="termos-de-uso.html">Termos de Uso</a>.</p></details>
+    <details class="card"><summary>Como me cadastro como profissional?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Ao criar a conta, escolha “Quero oferecer meus serviços” e preencha os dados e os documentos pedidos. Nossa equipe analisa o cadastro antes de o seu perfil aparecer para os clientes.</p></details>
+    <details class="card"><summary>Como falo com vocês?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>No app, em “Ajuda e contato”, ou pelo e-mail <a href="mailto:contato@donowl.com">contato@donowl.com</a>.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 DONOWL TECNOLOGIA LTDA<br>CNPJ 69.737.666/0001-23</div>
+    <nav aria-label="Rodapé"><a href="termos-de-uso.html">Termos de Uso</a><a href="politica-de-privacidade.html">Política de Privacidade</a><a href="excluir-conta.html">Excluir conta</a><a href="mailto:contato@donowl.com">contato@donowl.com</a></nav>
+  </div>
 </footer>
 
+<script>
+  // Menu do celular: fecha ao escolher um item ou tocar fora.
+  const menu = document.querySelector('.menu');
+  document.addEventListener('click', (e) => {
+    if (menu.open && (!menu.contains(e.target) || e.target.closest('a'))) menu.open = false;
+  });
+</script>
 </body>
 </html>

@@ -4,184 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Política de Privacidade — donowl</title>
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css">
-<style>
-  .shell {
-    max-width: 1080px;
-    margin-inline: auto;
-    display: grid;
-    grid-template-columns: 220px minmax(0,1fr);
-    gap: 40px;
-    padding-inline: 20px;
-    padding-block: 32px 64px;
-  }
-  @media (max-width: 860px) { .shell { grid-template-columns: 1fr; } }
-
-  nav.toc {
-    position: sticky;
-    top: 20px;
-    align-self: start;
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-    font-size: 13px;
-  }
-  @media (max-width: 860px) {
-    nav.toc {
-      position: static;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px 16px;
-      background: var(--surface);
-      margin-bottom: 8px;
-    }
-  }
-  nav.toc .toc-label {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 11px;
-    letter-spacing: .1em;
-    text-transform: uppercase;
-    color: var(--ink-faint);
-    margin-bottom: 8px;
-  }
-  nav.toc a {
-    color: var(--ink-muted);
-    text-decoration: none;
-    padding: 5px 8px;
-    border-radius: 7px;
-    line-height: 1.35;
-  }
-  nav.toc a:hover { color: var(--accent-strong); background: var(--accent-soft); }
-
-  main { min-width: 0; }
-
-  .doc-header {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    margin-bottom: 28px;
-    padding-bottom: 24px;
-    border-bottom: 1px solid var(--border);
-  }
-  .eyebrow {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 12px;
-    letter-spacing: .08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    font-weight: 600;
-  }
-  h1 {
-    font-family: 'Fraunces', serif;
-    font-weight: 600;
-    font-size: clamp(28px, 4vw, 38px);
-    margin: 0;
-    text-wrap: balance;
-    letter-spacing: -.01em;
-  }
-  .meta { font-size: 13px; color: var(--ink-muted); font-variant-numeric: tabular-nums; }
-
-  .draft-banner {
-    display: flex;
-    gap: 10px;
-    background: #FBEFE1;
-    border: 1px solid #E9C892;
-    color: #6B4A16;
-    border-radius: 12px;
-    padding: 14px 16px;
-    font-size: 13.5px;
-    line-height: 1.55;
-    margin-bottom: 32px;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) .draft-banner {
-      background: #332711; border-color: #5C4620; color: #E8C88A;
-    }
-  }
-  .draft-banner b { font-weight: 700; }
-
-  section { margin-bottom: 34px; }
-  section h2 {
-    font-family: 'Fraunces', serif;
-    font-weight: 600;
-    font-size: 20px;
-    margin: 0 0 12px;
-    display: flex;
-    align-items: baseline;
-    gap: 10px;
-    scroll-margin-top: 20px;
-  }
-  section h2 .num { font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--accent); font-weight: 600; }
-  section h3 { font-size: 15.5px; font-weight: 700; margin: 18px 0 6px; color: var(--ink); }
-  p, li { font-size: 15px; line-height: 1.68; color: var(--ink); hyphens: auto; }
-  @media (min-width: 861px) { p, li { text-align: justify; } }
-  p { margin: 0 0 12px; }
-  ul, ol { margin: 0 0 12px; padding-left: 22px; }
-  li { margin-bottom: 6px; }
-  strong { font-weight: 700; }
-  .placeholder {
-    background: var(--accent-soft);
-    color: var(--accent-strong);
-    border-radius: 4px;
-    padding: 1px 6px;
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 13px;
-    font-weight: 600;
-  }
-  a.inline { color: var(--accent-strong); }
-
-  .table-wrap { overflow-x: auto; margin: 14px 0; }
-  table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 13.5px; }
-  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
-  th {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 11px;
-    letter-spacing: .04em;
-    text-transform: uppercase;
-    color: var(--ink-faint);
-    font-weight: 600;
-  }
-  tr:last-child td { border-bottom: none; }
-
-  .callout {
-    border-left: 3px solid var(--accent);
-    background: var(--surface);
-    border-radius: 0 10px 10px 0;
-    padding: 12px 16px;
-    font-size: 14px;
-    color: var(--ink-muted);
-    margin: 14px 0;
-  }
-
-  footer.doc-footer {
-    margin-top: 40px;
-    padding-top: 20px;
-    border-top: 1px solid var(--border);
-    font-size: 12.5px;
-    color: var(--ink-faint);
-    line-height: 1.6;
-  }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/home.css">
+<link rel="stylesheet" href="/assets/paginas.css">
 </head>
 <body>
 
-<header class="site-header">
-  <a class="brand" href="/">
-    <picture>
-      <source srcset="assets/donowl_logo_light.png" media="(prefers-color-scheme: dark)">
-      <img src="assets/donowl_logo.png" alt="donowl">
-    </picture>
-    <span>donowl</span>
-  </a>
-  <nav class="site-nav">
-    <a href="termos-de-uso.html">Termos de Uso</a>
-    <a href="politica-de-privacidade.html" aria-current="page">Privacidade</a>
-  </nav>
+<header class="top">
+  <div class="bar card">
+    <a class="brand" href="/"><picture><source srcset="/assets/coruja_light.webp" media="(prefers-color-scheme: dark)"><img src="/assets/coruja.webp" width="30" height="30" alt=""></picture>donowl</a>
+    <nav class="links" aria-label="Principal"><a href="/#como-funciona">Como funciona</a><a href="/#modalidades">Modalidades</a><a href="/#profissionais">Para profissionais</a><a href="/#duvidas">Dúvidas</a></nav>
+    <details class="menu">
+      <summary aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+      <nav class="card" aria-label="Principal"><a href="/#como-funciona">Como funciona</a><a href="/#modalidades">Modalidades</a><a href="/#profissionais">Para profissionais</a><a href="/#duvidas">Dúvidas</a></nav>
+    </details>
+  </div>
 </header>
 
 <div class="shell">
@@ -363,14 +204,19 @@
   </main>
 </div>
 
-<footer class="site-footer">
-  <span>© 2026 donowl</span>
-  <nav>
-    <a href="termos-de-uso.html">Termos de Uso</a>
-    <a href="politica-de-privacidade.html">Política de Privacidade</a>
-    <a href="mailto:contato@donowl.com">contato@donowl.com</a>
-  </nav>
+<footer>
+  <div class="wrap">
+    <div>© 2026 DONOWL TECNOLOGIA LTDA<br>CNPJ 69.737.666/0001-23</div>
+    <nav aria-label="Rodapé"><a href="/termos-de-uso.html">Termos de Uso</a><a href="/politica-de-privacidade.html">Política de Privacidade</a><a href="/excluir-conta.html">Excluir conta</a><a href="mailto:contato@donowl.com">contato@donowl.com</a></nav>
+  </div>
 </footer>
 
+<script>
+  // Menu do celular: fecha ao escolher um item ou tocar fora.
+  const menu = document.querySelector('.menu');
+  document.addEventListener('click', (e) => {
+    if (menu.open && (!menu.contains(e.target) || e.target.closest('a'))) menu.open = false;
+  });
+</script>
 </body>
 </html>
